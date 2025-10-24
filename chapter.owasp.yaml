@@ -1,0 +1,30 @@
+community:
+  - name: chapter-chennai
+    platform: slack
+    url: https://owasp.slack.com/archives/CCVA64JPR
+    description: The slack channel for OWASP Chennai. Tweet to us at OWASPchennai
+leaders:
+  - name: Sundharakumar
+    email: sundharakumar@owasp.org
+  - name: Rejen Thompson
+    email: rejen.thompson@owasp.org
+    github: thompson005
+  - name: Aditya B
+    email: adithya.b@owasp.org
+location:
+  country: India
+  country_code: IN
+  region: Tamil Nadu
+  city: Chennai
+  latitude: 13.0836939
+  longitude: 80.270186
+name: OWASP Shiv Nadar Chennai
+repositories:
+  - name: www-chapter-shiv-nadar-chennai
+    url: https://github.com/OWASP/www-chapter-shiv-nadar-chennai
+    description: OWASP Foundation web repository
+tags:
+  - snuchennai-owasp-chapter-university
+  - custom-tag-1
+  - custom-tag-2
+website: https://owasp.org/www-chapter-shiv-nadar-chennai
